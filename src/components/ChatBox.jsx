@@ -27,7 +27,7 @@ const ChatBox = () => {
       setMessages(messages);
     });
 
-    return () => unsubscribe;
+    return () => unsubscribe();
   }, []);
 
   return (
